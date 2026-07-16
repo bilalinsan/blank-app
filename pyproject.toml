@@ -1,11 +1,13 @@
 [project]
-name = "blank-app-template"
-version = "0.1.0"
-description = "A simple Streamlit app template."
+name = "quotation-app"
+version = "1.0.0"
+description = "Sistem Otomatisasi Purchase Order (Quotation) - PT Daikin Airconditioning Indonesia"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.10"
 dependencies = [
-    "streamlit>=1.59.2",
+    "streamlit>=1.30.0",
+    "openpyxl>=3.1.0",
+    "xhtml2pdf>=0.2.11",
 ]
 
 [tool.uv]
